@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ar-Latn"><head><meta charset="utf-8">
+<title>Tkhyat fel lil</title>
+<meta name="claude:search" content="A welcome screen with an Arabic prayer, social media links, a QR code and a language choice between Oran Darija, Arabic and English.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+:root{--ink:#eef3ff;--bg:#050914;--amber:#ffb45c;color-scheme:dark}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:600 14px system-ui,sans-serif}
+canvas{display:block}
+div{position:fixed;pointer-events:none;text-shadow:0 2px 6px #000}
+#a{top:calc(14px + env(safe-area-inset-top,0px));left:18px}
+#b{bottom:calc(14px + env(safe-area-inset-bottom,0px));right:22px;text-align:right}
+#v{font:200 76px system-ui,sans-serif}
+#m{top:20%;width:100%;text-align:center;font-size:24px;color:var(--amber)}
+#c{bottom:calc(16px + env(safe-area-inset-bottom,0px));left:18px}
+section{position:fixed;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;gap:10px;overflow:auto;padding:24px 14px;box-sizing:border-box;background:#050914e6;text-align:center}
+section[hidden]{display:none}section a{color:var(--ink);border:1px solid #5c8cff;border-radius:20px;padding:7px 14px;text-decoration:none;display:inline-block;margin:3px}
+section label{display:flex;justify-content:space-between;gap:10px;width:min(320px,90vw)}input,select{font:inherit;width:180px;padding:5px}
+section button{font:700 18px system-ui;padding:10px 34px;border:0;border-radius:24px;background:var(--amber);color:#111;cursor:pointer}section img{width:150px;border-radius:8px}
+section h2{margin:0;font-size:22px;color:var(--amber)}
+.card{width:min(380px,100%);background:#0f1a33;border:1px solid #2b4375;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px;align-items:center;margin:auto 0;box-sizing:border-box}
+#links{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}#links a{display:flex;gap:10px;align-items:center;margin:0;border-radius:12px;direction:ltr}#links svg{width:18px;height:18px}
+#dua{line-height:1.9;font-size:16px}.card label{width:100%;align-items:center}.card input,.card select{background:#050914;color:var(--ink);border:1px solid #2b4375;border-radius:8px}
+section div{position:static;pointer-events:auto;text-shadow:none}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/fontawesome.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/brands.min.js"></script><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;900&display=swap">
+<style>
+:root{--bg:#090a0d;--panel:#14161c;--red:#ff2d3f;--amber:#ffc247;--ink:#f2f4f8;--line:#2a2e38}
+html,body{font-family:Cairo,system-ui,sans-serif}
+section{background:radial-gradient(ellipse at 50% 0,#2a0d14 0,var(--bg) 62%)}
+.card{width:min(400px,100%);background:var(--panel);border:1px solid var(--line);border-top:0;border-radius:6px 6px 22px 22px;padding:0 18px 20px;gap:14px;box-shadow:0 24px 60px #000a}
+.card:before{content:"";align-self:stretch;height:8px;margin:0 -18px;flex:none;background:linear-gradient(90deg,var(--red) 0 62%,#fff 62% 68%,var(--amber) 68% 74%,var(--red) 74%)}
+#dua{margin:0}
+section h2#ask{font-weight:900;font-size:21px;line-height:1.5;color:var(--ink);border-block:1px solid var(--line);padding:10px 0;align-self:stretch}
+.card select{background:var(--bg);border-color:var(--line);border-radius:20px;text-align:center;font-family:inherit}
+#links a{justify-content:flex-start;padding:10px 14px;background:#0d0f13;border:1px solid var(--line);border-inline-start:3px solid var(--red);border-radius:6px;transition:background .15s,transform .15s}
+#links a:hover{background:#221117;transform:translateX(3px)}
+#links a:last-child{grid-column:1/-1;justify-content:center}
+section a:focus-visible,select:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+section img{padding:8px;background:#fff;border:3px solid var(--red);border-radius:12px}
+.card>a{border-color:var(--red);font-weight:700}
+#langs{display:flex;gap:6px;align-self:stretch;direction:ltr}
+section #langs button{flex:1;font:700 14px Cairo,system-ui,sans-serif;padding:8px 4px;background:#090a0d;color:var(--ink);border:1px solid var(--line);border-radius:8px}
+section #langs button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#111}
+#langs button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+:root{--bg:#050507;--panel:#0d0e14;--red:#ff2d3f;--blue:#1f6bff;--amber:#4d8dff;--line:#1f2c4d}
+section{background:radial-gradient(ellipse at 0 0,#3a0a12 0,#0000 55%),radial-gradient(ellipse at 100% 100%,#081f55 0,#0000 55%),var(--bg)}
+.card:before{background:linear-gradient(90deg,var(--red) 0 45%,#000 45% 55%,var(--blue) 55%)}
+#links a:nth-child(even){border-inline-start-color:var(--blue)}
+#links a:hover{background:#111a30}
+section img#qr,section img{border-color:var(--blue)}
+.card>a{border-color:var(--blue)}
+.card{border-color:var(--line)}
+section #langs button[aria-pressed=true]{background:linear-gradient(90deg,#d5142a,#1457e0);border-color:var(--blue);color:#fff}
+section div#links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;direction:ltr}
+section #links a,section #links a:last-child{box-sizing:border-box;width:calc(25% - 6px);height:72px;padding:6px 2px;margin:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;border:1px solid var(--line);border-bottom:3px solid var(--red);border-radius:12px;font-size:11px}
+section #links a:nth-child(even){border-bottom-color:var(--blue)}
+#links a:hover{transform:translateY(-2px)}
+#links svg{width:24px;height:24px;flex:none}
+#coffee{margin:0;padding-top:12px;border-top:1px solid var(--line);align-self:stretch}
+section div#pay{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;align-self:stretch;direction:ltr}
+section #pay button,section #copy{font:700 11px Cairo,system-ui,sans-serif;background:#090a0d;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:8px 2px}
+section #pay button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;height:68px}
+#pay span,#pay svg{font-size:22px;line-height:24px;width:24px;height:24px}
+section #pay button[aria-pressed=true]{border-color:var(--blue);background:#111a30}
+section div#info{display:flex;flex-direction:column;gap:8px;align-items:center;align-self:stretch;direction:ltr}
+section div#info[hidden]{display:none}
+#info code{font-size:13px;word-break:break-all;user-select:all}
+section #copy{padding:6px 20px;border-color:var(--blue)}
+</style></head><body>
+<section id="intro"><div class="card"><p id="dua" lang="ar" dir="rtl">اللهم اغفر لنا ولوالدينا، وارحمنا، وبارك لنا في أوقاتنا.<br>لا تنسَ أن تستغفر ربك:<br><b>أستغفر الله العظيم وأتوب إليه</b></p><h2 id="ask"></h2><div id="langs" role="group" aria-label="Language"><button type="button" data-l="dz">وهرانية</button><button type="button" data-l="ar">العربية</button><button type="button" data-l="en">English</button></div><div id="links" style="position:static"><a href="https://www.snapchat.com/@med_ma7" target="_blank" rel="noopener"><i class="fa-brands fa-snapchat"></i>Snapchat</a><a href="https://www.instagram.com/medma_7/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i>Instagram</a><a href="https://www.facebook.com/medma07" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i>Facebook</a><a href="https://api.whatsapp.com/send/?phone=213668598710" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a><a href="https://t.me/med_ma7" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i>Telegram</a><a href="https://github.com/MedMA07" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>GitHub</a><a href="https://www.linkedin.com/in/medma7/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i>LinkedIn</a></div><img alt="QR code Linktree" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKUAAAClAQAAAAAVUAB3AAABqUlEQVR4nN2Xsa3bQBBE35ICTo5OHZwqIeWyPkBb+qY6cSEm9StwB1QHx4wEKI4DKbPsSBvYmxxugh3sYWZ3z8TvMRdPQPjXUNQBoYsnqCABpMmPrZcU+lwO6jgqSIsrWyaFNS5JfS4VOho/ts39+Mjnwaqfy8vy/hWtxoXQ5rMz2wai2MLNpk8rUOv23bE2mRkXSLEb5/1stvF0gCSpz6UmKO83V02WAxUNU8VRYY0nX7+dkta7u0thnn4r0A7sMC6ozW+mbgyDqwMa1GYSxE3aEue9p0pyOQSpFVVspZWjn0oKtGvSaLYQvsF1a/ndr7YCk+23lm82fr5+qbm8Ku/TkDLc23+vBWq1ni8Jx8G+RtvPB0hTv3tZ3j+hE+NC+LEDqvHk+ZJ9JoU+N0BcEpYdNfnok11cCGts5ctWIDuxra/twGWcDe1elPdpPGaATmmCJqnz3YI6IHSQqCCFLro6wCRhWq5YhgnePPvkY+dqpT43YNlx53qgF25GFTdMSs4TB4CjkEnUV8eJU0DUQJ3P1/nAbR/ePWt7aLLXglZAvWdXtv/4R/UL5r0DvclIOVEAAAAASUVORK5CYII="><a href="https://linktr.ee/el.amine.m" target="_blank" rel="noopener">linktr.ee/el.amine.m</a><p id="coffee" dir="rtl"></p>
+<div id="pay">
+<button type="button" data-n="ECCP (RIP)" data-v="00799999002782377888"><span aria-hidden="true">🏦</span>ECCP</button>
+<button type="button" data-n="PayPal (email)" data-v="moki4357@gmail.com"><i class="fa-brands fa-paypal"></i>PayPal</button>
+</div>
+<div id="info" hidden><b></b><code></code><button type="button" id="copy">Copy</button></div></div></section>
+<script>
+const T={dz:'ادعمني وأبوني في الحسابات تاعي لعزيز(ة) و الغالي(ة) ❤️',ar:'ادعمني وتابع حساباتي، عزيزي(تي) الغالي(ة) ❤️',en:'Support me and follow my accounts, my dear and precious friend ❤️'};
+const ask=document.getElementById('ask'),btns=document.querySelectorAll('#langs button');
+function setLang(l){ask.textContent=T[l];ask.dir=l==='en'?'ltr':'rtl';btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l))}
+btns.forEach(b=>b.onclick=()=>setLang(b.dataset.l));setLang('dz');
+const C={dz:'إلى حبيت تدعمني ماليا، كلي تشريلي قهوة ☕',ar:'إن أردت دعمي ماليًا، كأنك تشتري لي قهوة ☕',en:'If you want to support me, buy me a coffee ☕'};
+const coffee=document.getElementById('coffee'),info=document.getElementById('info'),code=info.querySelector('code'),copy=document.getElementById('copy'),pay=document.querySelectorAll('#pay button');
+document.querySelectorAll('#langs button').forEach(b=>b.addEventListener('click',()=>coffeeLang(b.dataset.l)));
+function coffeeLang(l){coffee.textContent=C[l];coffee.dir=l==='en'?'ltr':'rtl'}coffeeLang('dz');
+pay.forEach(b=>b.onclick=()=>{info.hidden=false;info.querySelector('b').textContent=b.dataset.n;code.textContent=b.dataset.v;copy.textContent='Copy';pay.forEach(x=>x.setAttribute('aria-pressed',x===b));info.scrollIntoView({block:'nearest'})});
+copy.onclick=()=>{const sel=()=>{getSelection().selectAllChildren(code);copy.textContent='Selected'};try{navigator.clipboard.writeText(code.textContent).then(()=>copy.textContent='Copied ✓',sel)}catch(e){sel()}};
+</script>
+</body></html>
