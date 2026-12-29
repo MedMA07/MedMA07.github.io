@@ -68,8 +68,36 @@ section div#info{display:flex;flex-direction:column;gap:8px;align-items:center;a
 section div#info[hidden]{display:none}
 #info code{font-size:13px;word-break:break-all;user-select:all}
 section #copy{padding:6px 20px;border-color:var(--blue)}
+section #aboutBtn,section #aboutLang button{font:700 14px Cairo,system-ui,sans-serif;background:#090a0d;color:var(--ink);border:1px solid var(--blue);border-radius:10px;padding:10px}
+section #aboutBtn{align-self:stretch}
+section div#about{align-self:stretch;display:flex;flex-direction:column;gap:10px}
+section div#about[hidden]{display:none}
+section div#aboutLang{display:flex;gap:8px;direction:ltr}
+#aboutLang button{flex:1}
+section #aboutLang button[aria-pressed=true]{background:#1457e0}
+#about article{text-align:start;line-height:1.7;font-weight:500}
+#about h3,#about h4{margin:8px 0 4px;color:var(--amber)}
+#about ul{margin:0;padding-inline-start:18px}
 </style></head><body>
-<section id="intro"><div class="card"><p id="dua" lang="ar" dir="rtl">اللهم اغفر لنا ولوالدينا، وارحمنا، وبارك لنا في أوقاتنا.<br>لا تنسَ أن تستغفر ربك:<br><b>أستغفر الله العظيم وأتوب إليه</b></p><h2 id="ask"></h2><div id="langs" role="group" aria-label="Language"><button type="button" data-l="dz">وهرانية</button><button type="button" data-l="ar">العربية</button><button type="button" data-l="en">English</button></div><div id="links" style="position:static"><a href="https://www.snapchat.com/@med_ma7" target="_blank" rel="noopener"><i class="fa-brands fa-snapchat"></i>Snapchat</a><a href="https://www.instagram.com/medma_7/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i>Instagram</a><a href="https://www.facebook.com/medma07" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i>Facebook</a><a href="https://api.whatsapp.com/send/?phone=213668598710" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a><a href="https://t.me/med_ma7" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i>Telegram</a><a href="https://github.com/MedMA07" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>GitHub</a><a href="https://www.linkedin.com/in/medma7/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i>LinkedIn</a></div><img alt="QR code Linktree" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKUAAAClAQAAAAAVUAB3AAABqUlEQVR4nN2Xsa3bQBBE35ICTo5OHZwqIeWyPkBb+qY6cSEm9StwB1QHx4wEKI4DKbPsSBvYmxxugh3sYWZ3z8TvMRdPQPjXUNQBoYsnqCABpMmPrZcU+lwO6jgqSIsrWyaFNS5JfS4VOho/ts39+Mjnwaqfy8vy/hWtxoXQ5rMz2wai2MLNpk8rUOv23bE2mRkXSLEb5/1stvF0gCSpz6UmKO83V02WAxUNU8VRYY0nX7+dkta7u0thnn4r0A7sMC6ozW+mbgyDqwMa1GYSxE3aEue9p0pyOQSpFVVspZWjn0oKtGvSaLYQvsF1a/ndr7YCk+23lm82fr5+qbm8Ku/TkDLc23+vBWq1ni8Jx8G+RtvPB0hTv3tZ3j+hE+NC+LEDqvHk+ZJ9JoU+N0BcEpYdNfnok11cCGts5ctWIDuxra/twGWcDe1elPdpPGaATmmCJqnz3YI6IHSQqCCFLro6wCRhWq5YhgnePPvkY+dqpT43YNlx53qgF25GFTdMSs4TB4CjkEnUV8eJU0DUQJ3P1/nAbR/ePWt7aLLXglZAvWdXtv/4R/UL5r0DvclIOVEAAAAASUVORK5CYII="><a href="https://linktr.ee/el.amine.m" target="_blank" rel="noopener">linktr.ee/el.amine.m</a><p id="coffee" dir="rtl"></p>
+<section id="intro"><div class="card"><p id="dua" lang="ar" dir="rtl">اللهم اغفر لنا ولوالدينا، وارحمنا، وبارك لنا في أوقاتنا.<br>لا تنسَ أن تستغفر ربك:<br><b>أستغفر الله العظيم وأتوب إليه</b></p><h2 id="ask"></h2><div id="langs" role="group" aria-label="Language"><button type="button" data-l="dz">وهرانية</button><button type="button" data-l="ar">العربية</button><button type="button" data-l="en">English</button></div><div id="links" style="position:static"><a href="https://www.snapchat.com/@med_ma7" target="_blank" rel="noopener"><i class="fa-brands fa-snapchat"></i>Snapchat</a><a href="https://www.instagram.com/medma_7/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i>Instagram</a><a href="https://www.facebook.com/medma07" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i>Facebook</a><a href="https://api.whatsapp.com/send/?phone=213668598710" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a><a href="https://t.me/med_ma7" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i>Telegram</a><a href="https://github.com/MedMA07" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>GitHub</a><a href="https://www.linkedin.com/in/medma7/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i>LinkedIn</a></div><img alt="QR code Linktree" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKUAAAClAQAAAAAVUAB3AAABqUlEQVR4nN2Xsa3bQBBE35ICTo5OHZwqIeWyPkBb+qY6cSEm9StwB1QHx4wEKI4DKbPsSBvYmxxugh3sYWZ3z8TvMRdPQPjXUNQBoYsnqCABpMmPrZcU+lwO6jgqSIsrWyaFNS5JfS4VOho/ts39+Mjnwaqfy8vy/hWtxoXQ5rMz2wai2MLNpk8rUOv23bE2mRkXSLEb5/1stvF0gCSpz6UmKO83V02WAxUNU8VRYY0nX7+dkta7u0thnn4r0A7sMC6ozW+mbgyDqwMa1GYSxE3aEue9p0pyOQSpFVVspZWjn0oKtGvSaLYQvsF1a/ndr7YCk+23lm82fr5+qbm8Ku/TkDLc23+vBWq1ni8Jx8G+RtvPB0hTv3tZ3j+hE+NC+LEDqvHk+ZJ9JoU+N0BcEpYdNfnok11cCGts5ctWIDuxra/twGWcDe1elPdpPGaATmmCJqnz3YI6IHSQqCCFLro6wCRhWq5YhgnePPvkY+dqpT43YNlx53qgF25GFTdMSs4TB4CjkEnUV8eJU0DUQJ3P1/nAbR/ePWt7aLLXglZAvWdXtv/4R/UL5r0DvclIOVEAAAAASUVORK5CYII="><a href="https://linktr.ee/el.amine.m" target="_blank" rel="noopener">linktr.ee/el.amine.m</a><button type="button" id="aboutBtn" aria-expanded="false">👤 About me</button>
+<div id="about" hidden>
+<div id="aboutLang"><button type="button" data-a="en">English</button><button type="button" data-a="ar">العربية الفصحى</button></div>
+<article data-t="en" lang="en" dir="ltr" hidden>
+<h3>Mengouchi Mohamed El-Amine</h3>
+<p>Electrical Engineering student at USTO-MB · Master 2 · Specialized in Instrumentation · Skills: Adobe Ps/Ai</p>
+<h4>🛠 Technical Skills</h4><ul><li><b>Microcontrollers:</b> ESP32, PIC16F877A, Arduino.</li><li><b>Languages:</b> C++, Assembly (ASM), Python (Data Science).</li><li><b>Tools:</b> Proteus Simulation, MATLAB, Adobe Suite (Ps/Ai).</li></ul>
+<h4>🗣 Languages</h4><ul><li>🇩🇿 Arabic: Native</li><li>🇬🇧 English: Intermediate / Proficient</li><li>🇫🇷 French: Intermediate</li></ul>
+<h4>🎨 Hobbies &amp; Interests</h4><ul><li>🛠 <b>DIY &amp; Decoration:</b> I love creating Pinterest-style decor and DIY projects.</li><li>📸 <b>Photography:</b> Capturing moments and editing with professional tools.</li><li>🎮 <b>Gaming:</b> Passionate about strategy and competitive games.</li><li>🎬 <b>Entertainment:</b> Big fan of movies, TV series and anime.</li><li>🌊 <b>Nature &amp; Outdoors:</b> I enjoy traveling, exploring nature and going to the beach.</li><li>🏋️ <b>Fitness:</b> Staying active and practicing sports.</li></ul>
+</article>
+<article data-t="ar" lang="ar" dir="rtl" hidden>
+<h3>منقوشي محمد الأمين</h3>
+<p>طالب هندسة كهربائية بجامعة <bdi>USTO-MB</bdi> · ماستر 2 · تخصص الأجهزة والقياس · المهارات: <bdi>Adobe Ps/Ai</bdi></p>
+<h4>🛠 المهارات التقنية</h4><ul><li><b>المتحكمات الدقيقة:</b> <bdi>ESP32, PIC16F877A, Arduino</bdi></li><li><b>لغات البرمجة:</b> <bdi>C++</bdi>، لغة التجميع <bdi>(ASM)</bdi>، بايثون (علم البيانات)</li><li><b>الأدوات:</b> محاكاة <bdi>Proteus</bdi>، و <bdi>MATLAB</bdi>، وحزمة <bdi>Adobe (Ps/Ai)</bdi></li></ul>
+<h4>🗣 اللغات</h4><ul><li>🇩🇿 العربية: اللغة الأم</li><li>🇬🇧 الإنجليزية: متوسط إلى متقدم</li><li>🇫🇷 الفرنسية: متوسط</li></ul>
+<h4>🎨 الهوايات والاهتمامات</h4><ul><li>🛠 <b>الأعمال اليدوية والديكور:</b> أحب صنع ديكورات بأسلوب <bdi>Pinterest</bdi> ومشاريع يدوية.</li><li>📸 <b>التصوير:</b> توثيق اللحظات وتعديل الصور بأدوات احترافية.</li><li>🎮 <b>الألعاب:</b> شغوف بألعاب الاستراتيجية والألعاب التنافسية.</li><li>🎬 <b>الترفيه:</b> من كبار محبي الأفلام والمسلسلات والأنمي.</li><li>🌊 <b>الطبيعة:</b> أستمتع بالسفر واستكشاف الطبيعة والذهاب إلى البحر.</li><li>🏋️ <b>اللياقة:</b> أحافظ على نشاطي وأمارس الرياضة.</li></ul>
+</article>
+</div>
+<p id="coffee" dir="rtl"></p>
 <div id="pay">
 <button type="button" data-n="ECCP (RIP)" data-v="00799999002782377888"><span aria-hidden="true">🏦</span>ECCP</button>
 <button type="button" data-n="PayPal (email)" data-v="moki4357@gmail.com"><i class="fa-brands fa-paypal"></i>PayPal</button>
@@ -86,5 +114,8 @@ document.querySelectorAll('#langs button').forEach(b=>b.addEventListener('click'
 function coffeeLang(l){coffee.textContent=C[l];coffee.dir=l==='en'?'ltr':'rtl'}coffeeLang('dz');
 pay.forEach(b=>b.onclick=()=>{info.hidden=false;info.querySelector('b').textContent=b.dataset.n;code.textContent=b.dataset.v;copy.textContent='Copy';pay.forEach(x=>x.setAttribute('aria-pressed',x===b));info.scrollIntoView({block:'nearest'})});
 copy.onclick=()=>{const sel=()=>{getSelection().selectAllChildren(code);copy.textContent='Selected'};try{navigator.clipboard.writeText(code.textContent).then(()=>copy.textContent='Copied ✓',sel)}catch(e){sel()}};
+const aBtn=document.getElementById('aboutBtn'),about=document.getElementById('about'),aLang=document.querySelectorAll('#aboutLang button');
+aBtn.onclick=()=>{about.hidden=!about.hidden;aBtn.setAttribute('aria-expanded',!about.hidden)};
+aLang.forEach(b=>b.onclick=()=>{about.querySelectorAll('article').forEach(a=>a.hidden=a.dataset.t!==b.dataset.a);aLang.forEach(x=>x.setAttribute('aria-pressed',x===b))});
 </script>
 </body></html>
