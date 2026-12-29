@@ -19,30 +19,7 @@
 
 ---
 
-وهرانية · العربية · English
-
 </div>
-## 🛠 Technical Skills
 
-- **Microcontrollers:** ESP32, PIC16F877A, Arduino.
-- **Languages:** C++, Assembly (ASM), Python (Data Science).
-- **Tools:** Proteus Simulation, MATLAB, Adobe Suite (Ps/Ai).
-
-## 🗣 Languages
-
-- 🇩🇿 **Arabic:** Native
-- 🇬🇧 **English:** Intermediate / Proficient
-- 🇫🇷 **French:** Intermediate
-
-## 🎨 Hobbies & Interests
-
-- 🛠 **DIY & Decoration:** I love creating Pinterest-style decor and DIY projects.
-- 📸 **Photography:** Capturing moments and editing with professional tools.
-- 🎮 **Gaming:** Passionate about strategy and competitive games.
-- 🎬 **Entertainment:** Big fan of Movies, TV Series, and Anime.
-- 🌊 **Nature & Outdoors:** I enjoy traveling, exploring nature, and going to the beach.
-- 🏋️ **Fitness:** Staying active and practicing sports.
-
-## 🌙 Faith & Identity
 
 - 🤲 Proud Muslim | الحمد لله
